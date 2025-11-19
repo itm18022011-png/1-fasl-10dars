@@ -1,0 +1,36 @@
+h1{
+    text-align: center;
+    color: white;
+}
+body{
+    background-color: rgba(205, 93, 93, 1);
+}
+b{
+    color: yellow;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+.olma .card {
+    background-color: black;
+    color: white;
+    width: 300px;
+    /* height: 300px; */
+    text-align: center;
+
+}
+
+.olma .card img {
+    width: 300px;
+    height: 170px;
+}
+.olma{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 100px;
+justify-content: center;
+}
